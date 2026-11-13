@@ -1,50 +1,53 @@
 # GLORIFIER Wiki
 
-**Committed to Glorify, Passion to Evangelize**
-
+**Committed to Glorify, Passion to Evangelize**  
 **Purpose • Stewardship • Service • Integrity**
 
-> Evidence Proves. AI Synthesizes.
+> Evidence proves. AI synthesizes. Humans govern consequential authority.
 
-Welcome to the GLORIFIER documentation hub. This Wiki documents the project's architecture, governance, security, operating procedures, integrations, and verification standards.
+Welcome to the documentation hub for **GLORIFIER7/GLORIFIER** — a provider-neutral intelligence orchestration and governance layer for AI-powered businesses.
 
-GLORIFIER's goal is to provide an AI-neutral orchestration and governance layer that coordinates intelligence providers, tools, and workflows under clear human authority.
+This Wiki explains the system's architecture, operating procedures, governance boundaries, integrations, and verification standards. It is documentation, not proof that every described capability is deployed or operational. The maintained source copies are in [`docs/wiki/`](https://github.com/GLORIFIER7/GLORIFIER/tree/main/docs/wiki).
 
-## Wiki pages
+## Start here
 
-- [[Architecture](https://chatgpt.com/c/Architecture)](Architecture)
-- [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-- [[Governance](https://chatgpt.com/c/Governance)](Governance)
-- [[Security](https://chatgpt.com/c/Security)](Security)
-- [[Deployment and Operations](https://chatgpt.com/c/Deployment-and-Operations)](Deployment-and-Operations)
-- [[Evidence and Verification](https://chatgpt.com/c/Evidence-and-Verification)](Evidence-and-Verification)
-- [[Data and Integrations](https://chatgpt.com/c/Data-and-Integrations)](Data-and-Integrations)
-- [[Releases and Change Control](https://chatgpt.com/c/Releases-and-Change-Control)](Releases-and-Change-Control)
+| Section | What it covers |
+|---|---|
+| [Architecture](https://github.com/GLORIFIER7/GLORIFIER/wiki/Architecture) | Control plane, services, runtime boundaries, and target architecture |
+| [Getting Started](https://github.com/GLORIFIER7/GLORIFIER/wiki/Getting-Started) | Contributor and operator entry points |
+| [Governance](https://github.com/GLORIFIER7/GLORIFIER/wiki/Governance) | Human authority, delegated autonomy, and approval gates |
+| [Security](https://github.com/GLORIFIER7/GLORIFIER/wiki/Security) | Access controls, secrets, verification, and incident response |
+| [Deployment and Operations](https://github.com/GLORIFIER7/GLORIFIER/wiki/Deployment-and-Operations) | Deployment targets, release checks, production verification, and recovery |
+| [Evidence and Verification](https://github.com/GLORIFIER7/GLORIFIER/wiki/Evidence-and-Verification) | Evidence requirements and status vocabulary |
+| [Data and Integrations](https://github.com/GLORIFIER7/GLORIFIER/wiki/Data-and-Integrations) | Data authority, migrations, provider integrations, and privacy |
+| [Releases and Change Control](https://github.com/GLORIFIER7/GLORIFIER/wiki/Releases-and-Change-Control) | PRs, checks, approvals, releases, and rollback |
 
-## Core principles
+## Operating principles
 
-1. **AI-neutral orchestration:** Coordinate AI capabilities without claiming to replace intelligence providers.
-2. **Human authority:** Consequential actions remain subject to explicit human authorization.
-3. **Least privilege:** Give every service and agent only the permissions it needs.
-4. **Evidence-first operations:** Never claim a feature is fixed, secure, deployed, or verified without supporting evidence.
-5. **Responsible resource use:** Prefer sustainable free-tier options where practical and disclose quotas and limitations.
-6. **Transparent status:** Clearly distinguish implemented functionality, target architecture, and unfinished work.
+1. **AI-neutral orchestration:** coordinate eligible intelligence providers and tools; do not claim that a provider is connected merely because its adapter or configuration exists.
+2. **Governed autonomy:** agents may observe, analyze, plan, test, and execute bounded low-risk actions within granted permissions. Human owners retain final authority over high-impact, irreversible, financial, legal, security, credential, and production-destructive actions.
+3. **Least privilege:** grant each agent, service, and integration only the permissions required for its approved task.
+4. **Evidence-first operation:** every completion or health claim must identify its scope and supporting evidence.
+5. **Truthful status:** distinguish implemented code, configured integrations, successful live checks, intended architecture, and unfinished work.
+6. **Resource stewardship:** respect free-tier limits and quotas. No paid service, spend, gas payment, or external commitment is implied by documentation.
 
 ## Verification vocabulary
 
-- **FULLY VERIFIED:** All defined checks for the stated scope passed using current evidence.
-- **VERIFIED:** A specific claim has direct supporting evidence.
-- **PARTIALLY VERIFIED:** Some checks passed, but material checks remain.
-- **NOT VERIFIED:** Evidence is insufficient or unavailable.
-- **DEGRADED:** An observed function is failing or below its requirement.
-- **NOT OBSERVABLE:** Available access cannot establish the state.
+- **FULLY VERIFIED** — every defined check for the stated scope passed using current evidence.
+- **VERIFIED** — the specific claim has direct supporting evidence.
+- **PARTIALLY VERIFIED** — some checks passed, but material checks remain.
+- **NOT VERIFIED** — evidence is absent, stale, or insufficient.
+- **DEGRADED** — an observed function is failing or below its requirement.
+- **NOT OBSERVABLE** — available access cannot establish the state.
 
-## Important limitation
+A passing CI run proves only what that workflow tested for its specific revision. It does not independently prove production deployment, uptime, authentication correctness, provider availability, database parity, or external economic outcomes.
 
-Passing CI does not independently establish production readiness, uptime, authentication correctness, provider availability, or database synchronization.
+## Repository and support
 
-Do not publish credentials, recovery phrases, private keys, personal data, or unsupported claims about users, revenue, privacy guarantees, or integrations.
+- [Source repository](https://github.com/GLORIFIER7/GLORIFIER)
+- [Source documentation](https://github.com/GLORIFIER7/GLORIFIER/tree/main/docs)
+- [Contribution guide](https://github.com/GLORIFIER7/GLORIFIER/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/GLORIFIER7/GLORIFIER/blob/main/SECURITY.md)
+- [Open issues](https://github.com/GLORIFIER7/GLORIFIER/issues)
 
-## Change policy
-
-Use reviewed changes and appropriate automated checks. Explicit human authorization is required for consequential merges, production deployments, secrets changes, and financial commitments.
+Do not publish credentials, API tokens, private keys, recovery phrases, personal data, or unsupported claims about revenue, users, privacy guarantees, integrations, or deployment health.
